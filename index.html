@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dictionary App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Quick Define</h1>
+
+    <p>
+      Enter the word :-
+      <input type="text" id="inputData" placeholder="Enter the Word" />
+    </p>
+
+    <button type="button" id="enterBtn">Submit</button>
+
+    <h2>The Entered word is :- <span id="givenWord"></span></h2>
+    <h2>Audio :-<audio id="audio" controls></audio></h2>
+
+    <ul id="dataList">
+      <li>Meaning:- <span id="meaning"></span></li>
+      <li>Example:- <span id="example"></span></li>
+      <li>Antonyms:- <span id="antonyms"></span></li>
+      <li>Synonyms:- <span id="synonyms"></span></li>
+    </ul>
+
+    <script src="script.js"></script>
+  </body>
+</html>
